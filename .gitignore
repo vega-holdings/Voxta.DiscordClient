@@ -1,0 +1,39 @@
+# Build outputs
+bin/
+obj/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Caches
+*.cache
+project.assets.json
+
+# Local settings (contains Discord token!)
+appsettings.Development.json
+
+# Token storage
+.voxta-token
+
+# Decompiled sources (use DLL references instead)
+libs/decompiled/
+libs/decompiled_*/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Working/temp files
+*.tmp
+*.temp
+*.md.bak
+
+# Claude Code files (project-specific instructions)
+CLAUDE.md
